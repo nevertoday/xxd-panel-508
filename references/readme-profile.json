@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 508｜Polka-Dot Cutout Stencil: keeps the photo and rebuilds its main form and objects as a Japanese stencil illustration on a pure white ground with full-bleed staggered polka dots. Unoutlined flat fills, hand-cut blunt edges and negative knockouts build a soft pastel main block with a bright geometric cap and inner-edge silhouettes, letting the dotted ground shine through. Hues follow the photo in warm-cool contrast; the left-shifted block bleeds only at the bottom, balanced by right-edge vertical archival numbering, a blade-cut title, cap notes and ticket-like text in any language (Chinese in simplified). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-508 or asks for a polka-dot stencil, knockout illustration or Japanese folk-craft poster from a photo.",
+  "short_description": "波点透底漏版：把照片化成错排波点白底上的日式漏版平涂，波点从镂空处连续透出",
+  "zh-CN": {
+    "name": "波点透底漏版",
+    "tagline": "把照片化成错排波点白底上的日式漏版平涂，波点从镂空处连续透出。",
+    "look": "上半留着原照片，真实的摄影风貌、光影和质感都在。下半变成纯白底上铺满错排波点的日式漏版插画：从照片里提炼出大形与物件，化作顶部带几何顶冠的扁平主块，以及从右底内缘切入的剪影。画法用无描线平涂、手切钝边和负形镂空，让波点白底从挖空处连续透出、图底互渗；色相随照片变化，锁定高调鲜亮的圆点与顶冠、粉彩柔调主块和高饱和细字，冷暖撞色洁净明朗、轻盈俏皮。波点底纹满版出血铺满下半，重心落在中轴偏左、占去大半的主块上，主块仅底边出血，上、左、右留出清楚匀齐的页边距不碰画边，右外沿用每张另起的竖排档案编号配重成非对称均衡；主块左下排着与剪影出自同一把刻刀的错落大字标题，顶冠居中排展签注释，细字像车票上的标记随照片情绪走，文字不限语种，用中文时一律为简体，标题只写照片里的物件、动作或地点而不写感悟，透出质朴稚趣的日式民艺气息。",
+    "traits": [
+      "错排波点纯白底",
+      "无描线平涂与手切钝边",
+      "负形镂空波点透底",
+      "高调顶冠与粉彩主块",
+      "左偏主块与右沿竖排编号",
+      "刻刀错落标题与车票细字"
+    ],
+    "good": [
+      "轮廓清楚、带分层或孔洞的蔬果点心与小动物：切开的菠萝、叠高的松饼、站立的白兔、插花陶瓶",
+      "有明快动作或鲜明道具的人物照：捧着鲜果的人、穿着彩色雨靴拎水壶、骑车或打伞的背影",
+      "造型简明的小建筑、船只与晴朗户外一角：蓝天下的彩色屋顶、海面上的白帆船、院角花房",
+      "光线明亮、冷暖分明的照片，容易转成鲜亮圆点顶冠、粉彩主块与高饱和细字的洁净撞色"
+    ],
+    "poor": [
+      "想保留暗黑压抑气氛、厚重阴影或深色背景的夜景与低暗照片（底面固定为明朗的波点纯白底）",
+      "需要保留精密机械细节、平滑渐变或写实立体光影的照片（形体会收成无描线平涂与手切钝边剪影）",
+      "想要黑线描边、四边出血铺满，或画面居中对称、不留上左右页边距的需求",
+      "想在标题里写抒情感悟或使用繁体中文的需求（标题只取具体物件、动作或地点，中文一律用简体）"
+    ]
+  },
+  "en": {
+    "name": "Polka-Dot Cutout Stencil",
+    "tagline": "Turns your photo into a flat Japanese stencil on white polka dots that shine through the cutouts.",
+    "look": "The upper half keeps the photograph with its true photographic look, light and texture intact. The lower half becomes a Japanese stencil illustration on a pure white ground filled edge to edge with regularly staggered polka dots: the photo's main form and objects are distilled into a flat pastel block topped with a geometric cap, joined by silhouettes cutting in from its right and bottom inner edges. Shapes use unoutlined flat fills, hand-cut blunt edges and negative knockouts so the white dotted ground shines continuously through every cutout, interlocking figure and ground; hues follow the photograph while locking a high-key bright dot-and-cap tone, a soft pastel main block and saturated tiny-text accents in clean warm-cool contrast that feels bright, airy and playful. Visual weight sits slightly left of centre on the main block, taking most of the lower half and bleeding only at the bottom while keeping clear, even margins along the top, left and right, counterbalanced asymmetrically by vertical archival numbering renewed for each image along the right outer edge; a staggered large title cut with the same blade as the silhouettes sits at the lower left, paired with centred exhibition-label notes in the cap and ticket-like small text matching the mood, working in any language (with simplified characters whenever Chinese is used) and naming concrete objects, actions or places rather than reflections in an honest, whimsical Japanese folk-craft aesthetic.",
+    "traits": [
+      "Staggered polka-dot white ground",
+      "Unoutlined flat fills and blunt hand-cut edges",
+      "Negative knockouts showing the dotted ground",
+      "Bright geometric cap and soft pastel block",
+      "Left-shifted block and vertical archival number",
+      "Blade-cut staggered title and ticket-like notes"
+    ],
+    "good": [
+      "Clear silhouettes or layered objects, food and animals: a sliced pineapple, a stack of pancakes, a standing white rabbit, a ceramic vase with blooms",
+      "Playful portraits or everyday gestures with bright props: someone holding citrus fruit, yellow rain boots with a watering can, a person carrying an umbrella",
+      "Simple small buildings, boats and sunny outdoor corners: a colourful house roof under blue sky, a white sailboat at sea, a garden greenhouse",
+      "Brightly lit photos with crisp warm-cool colour contrast that map cleanly into high-key dots, a pastel block and saturated small text"
+    ],
+    "poor": [
+      "Dark, moody or night photos meant to stay shadowy and heavy, since the design locks onto a bright pure white polka-dot ground",
+      "Detailed machinery, smooth gradients or realistic lighting that must remain intact, as shapes simplify into unoutlined flat fills and blunt cutouts",
+      "Requests for black contour lines, full bleed on all edges, or strict centre symmetry with no top and side margins",
+      "Titles meant to carry poetic reflections or traditional Chinese characters, since titles stick to concrete things, actions or places and Chinese uses simplified characters"
+    ]
+  },
+  "ja": {
+    "name": "水玉透かしステンシル",
+    "tagline": "写真を水玉の白地に描く日本のステンシル風平塗りに変え、抜き穴から水玉が透けます。",
+    "look": "上半分は元の写真のまま、写実的な光や質感、佇まいが残ります。下半分は純白の地に規則正しく互い違いの水玉を全面に敷く日本のステンシル風の挿絵となり、写真の大きな形や小物を幾何学的な冠を載せた平らな主塊と、右や下の内縁から切り込むシルエットにまとめ直します。輪郭線のない平塗り、手切りの鈍い縁、負の形のくり抜きで、抜き穴から水玉の白地が途切れず透けて図と地が溶け合い、色相は写真に合わせつつ、明るい高調の水玉と冠、柔らかなパステルの主塊、彩度の高い細かな文字を澄んだ寒暖の対比で保って軽やかで遊び心ある佇まいに整えます。水玉の地は下半分いっぱいに広げ、重心は中央より少し左の主塊に置いて下端だけ裁ち落としつつ上・左・右に揃った余白を残し、右外縁に作品ごとに新しく振る縦書きの資料番号で非対称の均衡をとり、左下にはシルエットと同じ刃で切り出したような段違いの大見出し、冠の中央に展示ラベル風の注記、切符の文字のような小文字を写真の気分に合わせて添え、言語は自由で中国語は簡体字とし、見出しには感想ではなく写っている物・動き・場所を記して素朴で愛嬌のある日本の民芸の趣に仕立てます。",
+    "traits": [
+      "互い違いの水玉と純白の地",
+      "輪郭なしの平塗りと手切りの鈍い縁",
+      "負の形のくり抜きと水玉の透け",
+      "明るい幾何学の冠とパステル主塊",
+      "左寄りの主塊と右縁の縦書き番号",
+      "切り文字風の見出しと切符風の小文字"
+    ],
+    "good": [
+      "輪郭が明快で層や穴のある食べ物・植物・動物：縦切りのパイナップル、重ねたパンケーキ、立ち姿の白ウサギ、花を挿した器",
+      "軽快な動きや小道具が映える人物写真：果物を手にした人、黄色い長靴とじょうろ、傘を差す後ろ姿",
+      "形がすっきりした小さな建物や船、晴れた屋外の一角：青空とカラフルな屋根、海を走る白いヨット、庭先の温室",
+      "光が明るく寒暖の色分けが分かりやすい写真（明るい水玉と冠、柔らかなパステル主塊の対比がきれいに生きます）"
+    ],
+    "poor": [
+      "暗く重い空気感や濃い影、暗い背景を残したい夜景や渋い写真（純白の水玉地と明るい色調に固定されます）",
+      "精密な機械の細部、滑らかなグラデーション、写実的な立体感を保ちたい写真（輪郭なしの平塗りと鈍い切り抜きに簡略化されます）",
+      "黒い輪郭線、四辺すべてへの裁ち落とし、左右対称の配置や余白なしの仕上がりを求める場合",
+      "見出しに詩的な感想を入れたい場合や繁体字の中国語を使いたい場合（見出しは具体的な物・動き・場所とし、中国語は簡体字になります）"
+    ]
+  },
+  "ko": {
+    "name": "물방울 컷아웃 스텐실",
+    "tagline": "사진을 엇갈린 물방울 흰 바탕의 일본식 스텐실 평칠로 바꾸고, 오려낸 틈으로 물방울이 이어져 비칩니다.",
+    "look": "위쪽은 원래 사진 그대로여서 실제 촬영의 빛과 질감, 분위기가 고스란히 남습니다. 아래쪽은 엇갈려 배열된 물방울 무늬의 순백 바탕 위에 펼쳐지는 일본식 스텐실 일러스트로 바뀌어, 사진 속 큰 형태와 사물을 기하학적 상단 관을 얹은 평면 주덩어리와 오른쪽·아래 안쪽 가장자리에서 파고드는 실루엣으로 간추립니다. 윤곽선 없는 평칠과 손으로 도려낸 듯 뭉툭한 가장자리, 음화 투각을 써서 오려낸 빈틈마다 물방울 흰 바탕이 끊기지 않고 비치며 형상과 바탕이 서로 스며들고, 색조는 사진을 따르되 밝고 선명한 물방울과 상단 관, 부드러운 파스텔 주덩어리, 채도 높은 작은 글자를 말끔한 한난 대비로 묶어 가볍고 장난스럽게 정돈합니다. 물방울 바탕은 아래쪽 화면 끝까지 가득 깔리고, 무게 중심은 가운데보다 약간 왼쪽의 주덩어리에 실려 아랫변만 끝까지 닿고 위·왼쪽·오른쪽에는 또렷하고 고른 여백을 남기며, 오른쪽 바깥 가장자리에 매번 새로 매기는 세로 기록 번호를 붙여 비대칭 균형을 이루고, 왼쪽 아래에는 실루엣과 같은 칼날로 베어낸 듯한 엇갈린 큰 제목, 상단 관 가운데에는 전시 라벨식 주석, 승차권 글자처럼 사진의 결에 맞춘 작은 글자를 얹되 언어는 자유이고 중국어는 간체로 쓰며 제목은 감상 대신 사진 속 사물·동작·장소만 담아 소박하고 아기자기한 일본 민예의 멋을 살립니다.",
+    "traits": [
+      "엇갈린 물방울 순백 바탕",
+      "윤곽선 없는 평칠과 손으로 베어낸 뭉툭한 선",
+      "음화 투각으로 이어져 비치는 물방울",
+      "선명한 기하학적 상단 관과 파스텔 주덩어리",
+      "왼쪽 치우친 주덩어리와 오른쪽 세로 기록 번호",
+      "칼로 오린 듯한 엇갈린 제목과 승차권식 작은 글자"
+    ],
+    "good": [
+      "윤곽이 분명하거나 층과 구멍이 있는 음식·식물·동물: 세로로 가른 파인애플, 겹겹이 쌓은 팬케이크, 두 발로 선 흰 토끼, 꽃을 꽂은 화병",
+      "경쾌한 동작이나 소품이 돋보이는 인물 사진: 과일을 들어 올린 사람, 노란 장화와 물뿌리개, 우산을 쓴 뒷모습",
+      "형태가 단정한 작은 건물과 배, 맑은 야외 한쪽: 파란 하늘 아래 색깔 있는 지붕, 바다 위 흰 돛단배, 정원 온실",
+      "빛이 환하고 차고 따뜻한 색 대비가 또렷한 사진(선명한 물방울·상단 관과 부드러운 파스텔 주덩어리의 대비가 말끔하게 살아납니다)"
+    ],
+    "poor": [
+      "어둡고 묵직한 분위기, 짙은 그림자, 어두운 배경을 지켜야 하는 야경이나 낮은 톤의 사진(밝은 순백 물방울 바탕으로 고정됩니다)",
+      "정밀한 기계 세부, 매끄러운 그라데이션, 사실적인 입체 명암을 그대로 남겨야 하는 사진(윤곽선 없는 평칠과 뭉툭한 오림 실루엣으로 단순화됩니다)",
+      "검은 윤곽선, 사방 끝까지 채우는 풀블리드, 좌우 대칭 구도나 여백 없는 배치를 원하는 경우",
+      "제목에 서정적인 감상을 쓰거나 번체 중국어를 쓰고 싶은 경우(제목은 사진 속 구체적인 사물·동작·장소만 적고 중국어는 간체만 씁니다)"
+    ]
+  },
+  "ar": {
+    "name": "استنسل النقاط المفرّغ",
+    "tagline": "يحوّل صورتك إلى استنسل ياباني مسطّح على أرضية بيضاء منقّطة تنفذ نقاطها باستمرار عبر الفراغات المفرّغة.",
+    "look": "يبقى النصف العلوي الصورة الأصلية بطابعها الفوتوغرافي الحقيقي وإضاءتها وملمسها من دون تغيير. ويتحول النصف السفلي إلى رسم استنسل ياباني على أرضية بيضاء نقية تغطيها نقاط متناوبة منتظمة، حيث يُختزل الشكل الرئيس وعناصر الصورة في كتلة لونية مسطّحة يعلوها تاج هندسي وتقطعها ظلال متداخلة من حافتيها الداخليتين اليمنى والسفلية. يُنفَّذ الرسم بمساحات لونية مسطّحة بلا خطوط محيطة، وبحواف يدوية غير حادة وتفريغ سالب يسمح بظهور الأرضية البيضاء المنقّطة باستمرار من خلال الفتحات فتتداخل الكتلة مع الخلفية؛ وتتبع الألوان الصورة مع تثبيت نقاط وتاج ساطعين، وكتلة رئيسة بألوان باستيل ناعمة، ونصوص صغيرة مشبعة في تباين دافئ وبارد صافٍ ومشرق وخفيف ومرح. وتمتد أرضية النقاط إلى كامل حدود النصف السفلي، فيما يميل ثقل التكوين إلى يسار المحور قليلاً في الكتلة الرئيسة التي تشغل معظم النصف السفلي ولا تلامس سوى الحافة السفلية تاركةً هوامش واضحة متساوية في الأعلى واليسار واليمين، ويوازنها على الحافة الخارجية اليمنى ترقيم أرشيفي عمودي يتجدد مع كل صورة؛ ويستقر أسفل يسار الكتلة عنوان كبير متدرج كأنه قُطع بالشفرة نفسها التي قصّت الظلال، وتتوسط التاج ملاحظات تشبه بطاقات المعارض مع كتابات دقيقة بروح تذاكر السفر توافق مزاج الصورة، بأي لغة تُختار ومع استخدام الصينية المبسطة عند الكتابة بالصينية، وبعناوين تسمّي الأشياء أو الأفعال أو الأماكن في الصورة بلا خواطر، لتشكّل جمالية حرفية شعبية يابانية بسيطة ومرحة.",
+    "traits": [
+      "أرضية بيضاء بنقاط متناوبة",
+      "ملء مسطّح بلا محيط وحواف يدوية",
+      "تفريغ سالب يكشف الأرضية المنقّطة",
+      "تاج هندسي ساطع وكتلة باستيل ناعمة",
+      "كتلة مائلة يساراً وترقيم أرشيفي عمودي",
+      "عنوان مقصوص بالشفرة وملاحظات كالتذاكر"
+    ],
+    "good": [
+      "عناصر وأطعمة ونباتات وحيوانات واضحة المحيط أو فيها طبقات وفتحات: أناناس مقطوع، فطائر مرصوصة، أرنب أبيض واقف، مزهرية فيها زهور",
+      "صور شخصية مرحة أو حركات يومية بأغراض واضحة: شخص يرفع ثماراً، حذاء مطر أصفر مع إبريق سقي، عابر يحمل مظلة",
+      "مبانٍ صغيرة بسيطة وقوارب وزوايا خارجية مشمسة: سقف ملون تحت سماء زرقاء، مركب شراعي أبيض في البحر، بيت زجاجي في حديقة",
+      "صور نهارية مشرقة بتباين واضح بين الألوان الدافئة والباردة، تتحول بصفاء إلى نقاط ساطعة وكتلة باستيل ونص صغير مشبع"
+    ],
+    "poor": [
+      "الصور الليلية أو القاتمة التي يُراد فيها إبقاء الظلال الثقيلة والأجواء الداكنة، فالتصميم يثبت على أرضية بيضاء نقية منقّطة ومشرقة",
+      "الآلات المعقّدة والتدرجات الناعمة والإضاءة الواقعية التي يلزم بقاؤها دقيقة، إذ تُختزل الأشكال إلى ملء مسطّح بلا محيط وقصّ غير حاد",
+      "طلب خطوط محيطية سوداء أو امتداد الكتلة إلى الحواف كلها أو تناظر وسطي صارم من دون هوامش علوية وجانبية",
+      "العناوين التي تُراد فيها خواطر شعرية أو حروف صينية تقليدية، فالعناوين تقتصر على الأشياء أو الأفعال أو الأماكن، والصينية تكون مبسّطة فقط"
+    ]
+  }
+}
