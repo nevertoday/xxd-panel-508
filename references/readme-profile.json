@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 508｜Polka-Dot Cutout Stencil: keeps the photo and rebuilds its main form and objects as a Japanese stencil illustration on a pure white ground with full-bleed staggered polka dots. Unoutlined flat fills, hand-cut blunt edges and negative knockouts build a soft pastel main block with a bright geometric cap and inner-edge silhouettes, letting the dotted ground shine through. Hues follow the photo in warm-cool contrast; the left-shifted block bleeds only at the bottom, balanced by right-edge vertical archival numbering, a blade-cut title, cap notes and ticket-like text in any language (Chinese in simplified). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-508 or asks for a polka-dot stencil, knockout illustration or Japanese folk-craft poster from a photo.",
-  "short_description": "波点透底漏版：把照片化成错排波点白底上的日式漏版平涂，波点从镂空处连续透出",
+  "short_description": "满纸彩波点·负形镂空·土产盒封贴：把照片化成错排波点白底上的日式漏版平涂，波点从镂空处连续透出",
   "zh-CN": {
-    "name": "波点透底漏版",
+    "name": "满纸彩波点·负形镂空·土产盒封贴",
+    "old_name": "波点透底漏版",
+    "open": "满纸彩色错排波点上，浮着没勾黑线的粉彩剪影，顶上扣着亮黄小冠或齿孔签，活像地方土产盒上的封贴。",
+    "points": [
+      {
+        "title": "海崖掏洞，石头变纸片",
+        "text": "暮色海滩贝壳那张，左上厚重的海崖换成橘黄平块，不涂阴影，直接掏出几个白洞让淡蓝波点透出来。底纹一穿过去，大石头就像一张薄纸片，左上角显得很轻。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "几颗白点，撑圆平涂柠檬",
+        "text": "三颗柠檬那张，果子只用亮黄平涂，既没画轮廓黑线，也没涂明暗过渡。每颗果皮在一侧空出四到六个小白点当高光，顶上那颗多带个绿圈果蒂，平面的黄块直接鼓成了圆滚滚的果子。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "波点铺满已经够热闹，出血得做取舍：底纹四边印到纸边，也就是四边出血；主图偏左占大半，只放底边出框，上左右留出匀齐空白，右沿再竖排一列细字把重心拉平。",
+    "trick_prompt": "错排彩色波点白底四边出血；主体无描线粉彩平涂，手切钝边并局部镂空透出波点；主图偏左仅底边出框，上左右留匀齐空白，右沿竖排细字。",
+    "when": "几颗水果、一枝春花、草地上的小狗，或是拍暗了的海边夕阳。",
     "tagline": "把照片化成错排波点白底上的日式漏版平涂，波点从镂空处连续透出。",
     "look": "上半留着原照片，真实的摄影风貌、光影和质感都在。下半变成纯白底上铺满错排波点的日式漏版插画：从照片里提炼出大形与物件，化作顶部带几何顶冠的扁平主块，以及从右底内缘切入的剪影。画法用无描线平涂、手切钝边和负形镂空，让波点白底从挖空处连续透出、图底互渗；色相随照片变化，锁定高调鲜亮的圆点与顶冠、粉彩柔调主块和高饱和细字，冷暖撞色洁净明朗、轻盈俏皮。波点底纹满版出血铺满下半，重心落在中轴偏左、占去大半的主块上，主块仅底边出血，上、左、右留出清楚匀齐的页边距不碰画边，右外沿用每张另起的竖排档案编号配重成非对称均衡；主块左下排着与剪影出自同一把刻刀的错落大字标题，顶冠居中排展签注释，细字像车票上的标记随照片情绪走，文字不限语种，用中文时一律为简体，标题只写照片里的物件、动作或地点而不写感悟，透出质朴稚趣的日式民艺气息。",
     "traits": [

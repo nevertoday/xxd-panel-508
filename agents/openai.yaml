@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 508"
-  short_description: "波点透底漏版：把照片化成错排波点白底上的日式漏版平涂，波点从镂空处连续透出"
+  short_description: "满纸彩波点·负形镂空·土产盒封贴：把照片化成错排波点白底上的日式漏版平涂，波点从镂空处连续透出"
   default_prompt: "Use $xxd-panel-508 to turn my photo into Polka-Dot Cutout Stencil artwork."
